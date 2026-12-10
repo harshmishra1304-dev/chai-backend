@@ -1,0 +1,15 @@
+{
+  "name": "chaiaurbackend",
+  "version": "1.0.0",
+  "description": "a chai aur backend video on youtube ",
+  "keywords": [
+    "javascript",
+    "chai",
+    "backend"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
